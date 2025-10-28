@@ -1,0 +1,7 @@
+trpg-site/
+│
+├─ index.html
+├─ style.css
+├─ gallery.js
+├─ images/          （キャラや背景画像などを保存）
+└─ mist.png         （霧アニメーション用のpng）
